@@ -3,6 +3,7 @@ import locale
 import numpy as np
 import mip
 from collections import namedtuple
+import os
 import glob
 import pandas as pd
 from datetime import datetime, timedelta
@@ -64,6 +65,7 @@ class Allocator:
 
     def Initialize(self):
         self.directory = ""
+        self.name = ""
         self.errorReport = ""
         self.mainSheet = None
         self.schedule = []
@@ -89,6 +91,9 @@ class Allocator:
             self.errorReport += f"{e}\n"
             return
 
+        ##### Set the season name #####
+        self.name = os.path.splitext(os.path.basename(excelFiles[0]))[0][len("Full Name"):].strip()
+
         ##### Find the constraint row #####
         for self.constraintRow in range(100):
             if self.mainSheet.iat[self.constraintRow,2] == "At least":
@@ -104,7 +109,7 @@ class Allocator:
             if not isinstance(weekday, str) or weekday == "" or pd.isna(date):
                 break
             pairs = int(pairs)
-            self.schedule.append(Game(weekday, date, (date - openingDay).days, time, opponent, type, price, pairs, seats, promotions))
+            self.schedule.append(Game(weekday, date, (date - openingDay).days, time, opponent.strip(), type.strip(), price, pairs, seats, promotions))
             self.GamesInPlan += 1
             self.PairsInPlan += pairs
             self.MaxPairsPerGame = max(self.MaxPairsPerGame, pairs)
@@ -423,7 +428,7 @@ class Allocator:
                             location += f" {self.fans[fix].name} ({self.fans[fix].ranking[gix]})"
                 for fanName in fanNames:
                     event = Event()
-                    event.name = f"Game vs {game.opponent}"
+                    event.name = f"{game.opponent} {self.name}"
                     event.begin = datetime.combine(game.date, game.time).astimezone()
                     event.duration = timedelta(hours=3)
                     event.description = f"Promotions: {'None' if pd.isna(game.promotions) else game.promotions}\n{location}"

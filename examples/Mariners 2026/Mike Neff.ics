@@ -7,51 +7,25 @@ ACTION:DISPLAY
 DESCRIPTION:Reminder
 TRIGGER:PT1H30M
 END:VALARM
+DESCRIPTION:Promotions: AL West Champs Replica Banner Night (First 20\,000 Fans\, presented by T-Mobile)\nType: B\, Attendees: Mike Neff (22) Mike Neff (22)
+DURATION:PT3H
+LOCATION:Type: B\, Attendees: Mike Neff (22) Mike Neff (22)
+DTSTART:20260328T014500Z
+SUMMARY:Guardians - Mariners 2026
+UID:8ed04ff1-1d13-4f50-bedc-2e6ad6ff66d8@8ed0.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
 DESCRIPTION:Promotions: None\nType: D\, Attendees: Mike Neff (12) Mike Neff (12)
 DURATION:PT3H
 LOCATION:Type: D\, Attendees: Mike Neff (12) Mike Neff (12)
 DTSTART:20260331T014000Z
-SUMMARY:Game vs Yankees 
-UID:ff47d34d-2fbf-4a5b-aab9-8b4d5d25339a@ff47.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: None\nType: C\, Attendees: Michael Jones (2) Mike Neff (6)
-DURATION:PT3H
-LOCATION:Type: C\, Attendees: Michael Jones (2) Mike Neff (6)
-DTSTART:20260621T021000Z
-SUMMARY:Game vs Red Sox 
-UID:1d612d6b-cece-449e-a402-148829076933@1d61.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: Julio Rodríguez ’90s Jersey Night (First 15\,000 Fans\, presented by KeyBank)\nType: C\, Attendees: Mike Neff (1) Mike Neff (1)
-DURATION:PT3H
-LOCATION:Type: C\, Attendees: Mike Neff (1) Mike Neff (1)
-DTSTART:20260531T021000Z
-SUMMARY:Game vs D-backs 
-UID:0788e6df-967d-4bca-aeb3-ba9e2882099c@0788.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: None\nType: A\, Attendees: Michael Jones (1) Mike Neff (7)
-DURATION:PT3H
-LOCATION:Type: A\, Attendees: Michael Jones (1) Mike Neff (7)
-DTSTART:20260719T000800Z
-SUMMARY:Game vs Giants 
-UID:76216f58-d35c-4989-b549-8030fdc44d48@7621.org
+SUMMARY:Yankees - Mariners 2026
+UID:abc7739c-5ce9-43ed-b978-1208f94fc60b@abc7.org
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -63,47 +37,8 @@ DESCRIPTION:Promotions: Fireworks Night (presented by T-Mobile)\nType: A\, Atten
 DURATION:PT3H
 LOCATION:Type: A\, Attendees: Cole Graves (6) Mike Neff (15)
 DTSTART:20260926T021000Z
-SUMMARY:Game vs Angels 
-UID:e4848761-ff29-4ce7-bc65-b5c2f9353ac9@e484.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: Randy Johnson Number Retirement Ceremony Night\nType: A\, Attendees: Mike Neff (1) Tom Grandine (2)
-DURATION:PT3H
-LOCATION:Type: A\, Attendees: Mike Neff (1) Tom Grandine (2)
-DTSTART:20260503T014000Z
-SUMMARY:Game vs Royals 
-UID:68ecd8ea-f392-422f-8b13-0b083f514395@68ec.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: Salute to Armed Forces Night – Military Cap Giveaway (First 10\,000 Fans\, presented by Boeing)\nType: D\, Attendees: Mike Neff (8) Tom Grandine (9)
-DURATION:PT3H
-LOCATION:Type: D\, Attendees: Mike Neff (8) Tom Grandine (9)
-DTSTART:20260516T231500Z
-SUMMARY:Game vs Padres 
-UID:396d0d84-cd4e-4244-956a-096ef6f7f280@396d.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: Kingdome Fanny Pack Hat Night (First 10\,000 Fans\, presented by Global FCU)\nType: B\, Attendees: Michael Erisman (4) Mike Neff (21)
-DURATION:PT3H
-LOCATION:Type: B\, Attendees: Michael Erisman (4) Mike Neff (21)
-DTSTART:20260418T014000Z
-SUMMARY:Game vs Rangers 
-UID:be759ec9-5e87-4d74-8e59-72d2b20f0849@be75.org
+SUMMARY:Angels - Mariners 2026
+UID:bfb8d3cb-7bd6-4a4a-924b-fe4bce1f7144@bfb8.org
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -115,8 +50,8 @@ DESCRIPTION:Promotions: Ichiro Replica Statue Night (First 40\,000 Fans)\nType: 
 DURATION:PT3H
 LOCATION:Type: D\, Attendees: Mike Neff (3) Mike Neff (3)
 DTSTART:20260411T014000Z
-SUMMARY:Game vs Astros 
-UID:e23ef794-6aed-4f80-a9fb-07c107ab59ed@e23e.org
+SUMMARY:Astros - Mariners 2026
+UID:c20c0702-ea81-4a57-a15b-84137502e644@c20c.org
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -124,12 +59,51 @@ ACTION:DISPLAY
 DESCRIPTION:Reminder
 TRIGGER:PT1H30M
 END:VALARM
-DESCRIPTION:Promotions: AL West Champs Replica Banner Night (First 20\,000 Fans\, presented by T-Mobile)\nType: B\, Attendees: Mike Neff (22) Mike Neff (22)
+DESCRIPTION:Promotions: Julio Rodríguez ’90s Jersey Night (First 15\,000 Fans\, presented by KeyBank)\nType: C\, Attendees: Mike Neff (1) Mike Neff (1)
 DURATION:PT3H
-LOCATION:Type: B\, Attendees: Mike Neff (22) Mike Neff (22)
-DTSTART:20260328T014500Z
-SUMMARY:Game vs Guardians 
-UID:e084e060-8748-4e34-83a8-4e7590227bcb@e084.org
+LOCATION:Type: C\, Attendees: Mike Neff (1) Mike Neff (1)
+DTSTART:20260531T021000Z
+SUMMARY:D-backs - Mariners 2026
+UID:39ed3d49-c6da-41a9-a294-8dbcc502a7b7@39ed.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: None\nType: C\, Attendees: Michael Jones (2) Mike Neff (6)
+DURATION:PT3H
+LOCATION:Type: C\, Attendees: Michael Jones (2) Mike Neff (6)
+DTSTART:20260621T021000Z
+SUMMARY:Red Sox - Mariners 2026
+UID:c183e90e-1d73-4939-83cb-6016e0ca14f8@c183.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: Salute to Armed Forces Night – Military Cap Giveaway (First 10\,000 Fans\, presented by Boeing)\nType: D\, Attendees: Mike Neff (8) Tom Grandine (9)
+DURATION:PT3H
+LOCATION:Type: D\, Attendees: Mike Neff (8) Tom Grandine (9)
+DTSTART:20260516T231500Z
+SUMMARY:Padres - Mariners 2026
+UID:e7d18b3e-a560-4ba4-963a-f8587d8157e8@e7d1.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: Randy Johnson Number Retirement Ceremony Night\nType: A\, Attendees: Mike Neff (1) Tom Grandine (2)
+DURATION:PT3H
+LOCATION:Type: A\, Attendees: Mike Neff (1) Tom Grandine (2)
+DTSTART:20260503T014000Z
+SUMMARY:Royals - Mariners 2026
+UID:4670dc46-a0e5-43d7-a593-48e493e3844d@4670.org
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -141,7 +115,33 @@ DESCRIPTION:Promotions: Fireworks Night (presented by T-Mobile)\nType: A\, Atten
 DURATION:PT3H
 LOCATION:Type: A\, Attendees: Eric Brechner (55) Mike Neff (17)
 DTSTART:20260704T021000Z
-SUMMARY:Game vs Blue Jays 
-UID:7a4266f0-aa22-42a9-ba87-521cec539c46@7a42.org
+SUMMARY:Blue Jays - Mariners 2026
+UID:9845a6d8-764d-4cb1-95bd-2611c6d7218e@9845.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: None\nType: A\, Attendees: Michael Jones (1) Mike Neff (7)
+DURATION:PT3H
+LOCATION:Type: A\, Attendees: Michael Jones (1) Mike Neff (7)
+DTSTART:20260719T000800Z
+SUMMARY:Giants - Mariners 2026
+UID:b04095af-cd07-42dd-95e0-d0046bd3953c@b040.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: Kingdome Fanny Pack Hat Night (First 10\,000 Fans\, presented by Global FCU)\nType: B\, Attendees: Michael Erisman (4) Mike Neff (21)
+DURATION:PT3H
+LOCATION:Type: B\, Attendees: Michael Erisman (4) Mike Neff (21)
+DTSTART:20260418T014000Z
+SUMMARY:Rangers - Mariners 2026
+UID:8ba5a2fb-0e03-4e35-8594-161aa816c335@8ba5.org
 END:VEVENT
 END:VCALENDAR

@@ -7,103 +7,12 @@ ACTION:DISPLAY
 DESCRIPTION:Reminder
 TRIGGER:PT1H30M
 END:VALARM
-DESCRIPTION:Promotions: None\nType: C\, Attendees: Al Erisman (15) Fritz Klein (10)
-DURATION:PT3H
-LOCATION:Type: C\, Attendees: Al Erisman (15) Fritz Klein (10)
-DTSTART:20260806T201000Z
-SUMMARY:Game vs Tigers 
-UID:76d19627-88fc-47d3-81e5-df2130e87ffa@76d1.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
 DESCRIPTION:Promotions: None\nType: A\, Attendees: Al Erisman (29) Fritz Klein (9)
 DURATION:PT3H
 LOCATION:Type: A\, Attendees: Al Erisman (29) Fritz Klein (9)
 DTSTART:20260603T194000Z
-SUMMARY:Game vs Mets 
-UID:a07378c1-56b4-4ed4-ae96-44de9910202d@a073.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: None\nType: B\, Attendees: Eric Brechner (42) Fritz Klein (5)
-DURATION:PT3H
-LOCATION:Type: B\, Attendees: Eric Brechner (42) Fritz Klein (5)
-DTSTART:20260722T194000Z
-SUMMARY:Game vs Reds 
-UID:ad22cae6-704e-4802-b745-4ba31d374b21@ad22.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: Andrés Muñoz POP! Collectible 3-Day Giveaway (First 10\,000 Fans\, presented by Funko)\nType: B\, Attendees: Fritz Klein (2) Ryan Falls (21)
-DURATION:PT3H
-LOCATION:Type: B\, Attendees: Fritz Klein (2) Ryan Falls (21)
-DTSTART:20260910T201000Z
-SUMMARY:Game vs Rangers 
-UID:f13adc60-3d64-49bb-adaf-262a99c2ce61@f13a.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: None\nType: D\, Attendees: Eric Brechner (50) Fritz Klein (7)
-DURATION:PT3H
-LOCATION:Type: D\, Attendees: Eric Brechner (50) Fritz Klein (7)
-DTSTART:20260401T201000Z
-SUMMARY:Game vs Yankees 
-UID:03c3d898-daf0-403e-87ec-5d366394632e@03c3.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: ’70s Pin Day (First 10\,000 Fans\, presented by KeyBank)\nType: B\, Attendees: Fritz Klein (7) Fritz Klein (7)
-DURATION:PT3H
-LOCATION:Type: B\, Attendees: Fritz Klein (7) Fritz Klein (7)
-DTSTART:20260419T201000Z
-SUMMARY:Game vs Rangers 
-UID:bad6aee3-6d07-488b-9f3c-ba48e0111f3b@bad6.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: Cal Raleigh POP! Collectible 3-Day Giveaway (First 10\,000 Fans\, presented by Funko)\nType: A\, Attendees: Eric Brechner (27) Fritz Klein (27)
-DURATION:PT3H
-LOCATION:Type: A\, Attendees: Eric Brechner (27) Fritz Klein (27)
-DTSTART:20260703T014000Z
-SUMMARY:Game vs Angels 
-UID:0661a785-0d42-4467-b234-60f69ce36ac1@0661.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: None\nType: B\, Attendees: Fritz Klein (22) Fritz Klein (22)
-DURATION:PT3H
-LOCATION:Type: B\, Attendees: Fritz Klein (22) Fritz Klein (22)
-DTSTART:20260618T014000Z
-SUMMARY:Game vs Orioles 
-UID:7506f96b-5081-4443-b89f-46d96c01f5ea@7506.org
+SUMMARY:Mets - Mariners 2026
+UID:e0cb5481-d997-43a8-88a6-a49fbf7acad8@e0cb.org
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -115,8 +24,8 @@ DESCRIPTION:Promotions: None\nType: B\, Attendees: Al Erisman (6) Fritz Klein (1
 DURATION:PT3H
 LOCATION:Type: B\, Attendees: Al Erisman (6) Fritz Klein (1)
 DTSTART:20260826T201000Z
-SUMMARY:Game vs Phillies 
-UID:463c9bcc-f2ee-4662-ab06-f7c42af9e7d6@463c.org
+SUMMARY:Phillies - Mariners 2026
+UID:9f46dbd8-8d88-48aa-a371-2c900c9240aa@9f46.org
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -128,7 +37,98 @@ DESCRIPTION:Promotions: None\nType: B\, Attendees: Fritz Klein (3) Karen Boehmer
 DURATION:PT3H
 LOCATION:Type: B\, Attendees: Fritz Klein (3) Karen Boehmer (13)
 DTSTART:20260506T201000Z
-SUMMARY:Game vs Braves 
-UID:f611a641-6990-4518-ab37-3255606b5822@f611.org
+SUMMARY:Braves - Mariners 2026
+UID:fb376f38-73cb-449c-9daa-a268b3b216a3@fb37.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: None\nType: D\, Attendees: Eric Brechner (50) Fritz Klein (7)
+DURATION:PT3H
+LOCATION:Type: D\, Attendees: Eric Brechner (50) Fritz Klein (7)
+DTSTART:20260401T201000Z
+SUMMARY:Yankees - Mariners 2026
+UID:70cfab02-f744-41a6-bc9e-6b9f2ef718b4@70cf.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: Cal Raleigh POP! Collectible 3-Day Giveaway (First 10\,000 Fans\, presented by Funko)\nType: A\, Attendees: Eric Brechner (27) Fritz Klein (27)
+DURATION:PT3H
+LOCATION:Type: A\, Attendees: Eric Brechner (27) Fritz Klein (27)
+DTSTART:20260703T014000Z
+SUMMARY:Angels - Mariners 2026
+UID:9b53805e-f478-4acc-90b8-a9e1f259dcd3@9b53.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: Andrés Muñoz POP! Collectible 3-Day Giveaway (First 10\,000 Fans\, presented by Funko)\nType: B\, Attendees: Fritz Klein (2) Ryan Falls (21)
+DURATION:PT3H
+LOCATION:Type: B\, Attendees: Fritz Klein (2) Ryan Falls (21)
+DTSTART:20260910T201000Z
+SUMMARY:Rangers - Mariners 2026
+UID:84559ab6-b40d-4e04-8af3-70f5f9111fc9@8455.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: None\nType: B\, Attendees: Fritz Klein (22) Fritz Klein (22)
+DURATION:PT3H
+LOCATION:Type: B\, Attendees: Fritz Klein (22) Fritz Klein (22)
+DTSTART:20260618T014000Z
+SUMMARY:Orioles - Mariners 2026
+UID:12bf7f88-57d9-4b25-9e74-e8558601ef84@12bf.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: None\nType: B\, Attendees: Eric Brechner (42) Fritz Klein (5)
+DURATION:PT3H
+LOCATION:Type: B\, Attendees: Eric Brechner (42) Fritz Klein (5)
+DTSTART:20260722T194000Z
+SUMMARY:Reds - Mariners 2026
+UID:88acfdf8-49cb-404a-b2ed-f1c840130d36@88ac.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: None\nType: C\, Attendees: Al Erisman (15) Fritz Klein (10)
+DURATION:PT3H
+LOCATION:Type: C\, Attendees: Al Erisman (15) Fritz Klein (10)
+DTSTART:20260806T201000Z
+SUMMARY:Tigers - Mariners 2026
+UID:dc719faf-1bcd-4300-8e10-691fc9696074@dc71.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: ’70s Pin Day (First 10\,000 Fans\, presented by KeyBank)\nType: B\, Attendees: Fritz Klein (7) Fritz Klein (7)
+DURATION:PT3H
+LOCATION:Type: B\, Attendees: Fritz Klein (7) Fritz Klein (7)
+DTSTART:20260419T201000Z
+SUMMARY:Rangers - Mariners 2026
+UID:9056743d-0787-4268-8055-2d133cee5459@9056.org
 END:VEVENT
 END:VCALENDAR

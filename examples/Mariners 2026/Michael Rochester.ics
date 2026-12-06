@@ -7,12 +7,12 @@ ACTION:DISPLAY
 DESCRIPTION:Reminder
 TRIGGER:PT1H30M
 END:VALARM
-DESCRIPTION:Promotions: ’90s Pin Day (First 10\,000 Fans\, presented by KeyBank)\nType: C\, Attendees: Eric Brechner (7) Michael Rochester (11)
+DESCRIPTION:Promotions: ’00s Pin Day (First 10\,000 Fans\, presented by KeyBank)\nType: C\, Attendees: Eric Brechner (6) Michael Rochester (7)
 DURATION:PT3H
-LOCATION:Type: C\, Attendees: Eric Brechner (7) Michael Rochester (11)
-DTSTART:20260531T201000Z
-SUMMARY:Game vs D-backs 
-UID:898033e7-1208-4e37-a49a-286edb9462d6@8980.org
+LOCATION:Type: C\, Attendees: Eric Brechner (6) Michael Rochester (7)
+DTSTART:20260719T201000Z
+SUMMARY:Giants - Mariners 2026
+UID:33185de5-2cca-4e39-8974-8bd00009d086@3318.org
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -24,8 +24,8 @@ DESCRIPTION:Promotions: 50 Seasons Pin Day (First 10\,000 Fans\, presented by Ke
 DURATION:PT3H
 LOCATION:Type: A\, Attendees: Cole Graves (8) Michael Rochester (5)
 DTSTART:20260809T201000Z
-SUMMARY:Game vs Rays 
-UID:846754e3-9b84-487e-8219-51983770538e@8467.org
+SUMMARY:Rays - Mariners 2026
+UID:9eb52658-9aaa-4fb7-b612-3fde72ea3793@9eb5.org
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -37,8 +37,8 @@ DESCRIPTION:Promotions: ’20s Pin Night (First 10\,000 Fans\, presented by KeyB
 DURATION:PT3H
 LOCATION:Type: A\, Attendees: Eric Brechner (4) Michael Rochester (2)
 DTSTART:20260927T014000Z
-SUMMARY:Game vs Angels 
-UID:4ed021cf-804a-4f1e-bf56-f514d3e72b25@4ed0.org
+SUMMARY:Angels - Mariners 2026
+UID:69f418bf-b99d-4498-bcdc-e1aabd097ea0@69f4.org
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -46,12 +46,12 @@ ACTION:DISPLAY
 DESCRIPTION:Reminder
 TRIGGER:PT1H30M
 END:VALARM
-DESCRIPTION:Promotions: ’00s Pin Day (First 10\,000 Fans\, presented by KeyBank)\nType: C\, Attendees: Eric Brechner (6) Michael Rochester (7)
+DESCRIPTION:Promotions: ’90s Pin Day (First 10\,000 Fans\, presented by KeyBank)\nType: C\, Attendees: Eric Brechner (7) Michael Rochester (11)
 DURATION:PT3H
-LOCATION:Type: C\, Attendees: Eric Brechner (6) Michael Rochester (7)
-DTSTART:20260719T201000Z
-SUMMARY:Game vs Giants 
-UID:c592fd56-4131-4f4a-afa0-e800583c6849@c592.org
+LOCATION:Type: C\, Attendees: Eric Brechner (7) Michael Rochester (11)
+DTSTART:20260531T201000Z
+SUMMARY:D-backs - Mariners 2026
+UID:1dff75d1-d89c-4989-be92-39cb1696249b@1dff.org
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -63,7 +63,7 @@ DESCRIPTION:Promotions: ’80s Pin Day (First 10\,000 Fans\, presented by KeyBan
 DURATION:PT3H
 LOCATION:Type: A\, Attendees: Eric Brechner (8) Michael Rochester (15)
 DTSTART:20260503T201000Z
-SUMMARY:Game vs Royals 
-UID:91df648f-742e-4e77-9285-a41e9819533d@91df.org
+SUMMARY:Royals - Mariners 2026
+UID:7feb6a37-e08d-475f-965e-293ef6887aae@7feb.org
 END:VEVENT
 END:VCALENDAR

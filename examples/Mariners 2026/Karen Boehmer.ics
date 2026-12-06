@@ -11,47 +11,8 @@ DESCRIPTION:Promotions: Fireworks Night + Season Ticket Member Appreciation Nigh
 DURATION:PT3H
 LOCATION:Type: A\, Attendees: Karen Boehmer (7) Karen Boehmer (7)
 DTSTART:20260801T021000Z
-SUMMARY:Game vs Twins 
-UID:715c1c12-d7ac-490a-96c9-f20e02dc5395@715c.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: Stars & Stripes Soccer Jersey Day (First 15\,000 Fans\, presented by Alaska Airlines)\nType: B\, Attendees: Karen Boehmer (16) Karen Boehmer (16)
-DURATION:PT3H
-LOCATION:Type: B\, Attendees: Karen Boehmer (16) Karen Boehmer (16)
-DTSTART:20260618T201000Z
-SUMMARY:Game vs Orioles 
-UID:926b9eeb-ec1f-4c68-89eb-520aeafbe73c@926b.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: None\nType: D\, Attendees: Karen Boehmer (12) Karen Boehmer (12)
-DURATION:PT3H
-LOCATION:Type: D\, Attendees: Karen Boehmer (12) Karen Boehmer (12)
-DTSTART:20260422T201000Z
-SUMMARY:Game vs Athletics 
-UID:5fa29040-5f4e-4600-b2b6-3dc3fe1ae256@5fa2.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: None\nType: B\, Attendees: Fritz Klein (3) Karen Boehmer (13)
-DURATION:PT3H
-LOCATION:Type: B\, Attendees: Fritz Klein (3) Karen Boehmer (13)
-DTSTART:20260506T201000Z
-SUMMARY:Game vs Braves 
-UID:5f5df4b1-4b4d-43f8-b375-5d8fc540fe73@5f5d.org
+SUMMARY:Twins - Mariners 2026
+UID:7253841b-ecce-4908-8e25-1fe5446e3541@7253.org
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -63,7 +24,46 @@ DESCRIPTION:Promotions: None\nType: B\, Attendees: Karen Boehmer (4) Karen Boehm
 DURATION:PT3H
 LOCATION:Type: B\, Attendees: Karen Boehmer (4) Karen Boehmer (4)
 DTSTART:20260520T201000Z
-SUMMARY:Game vs White Sox 
-UID:04add5ce-1dd3-4ea0-b991-9fc0dc571481@04ad.org
+SUMMARY:White Sox - Mariners 2026
+UID:6337f9e3-c9f7-4ef8-ac4d-e5b2a6f7a89e@6337.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: None\nType: D\, Attendees: Karen Boehmer (12) Karen Boehmer (12)
+DURATION:PT3H
+LOCATION:Type: D\, Attendees: Karen Boehmer (12) Karen Boehmer (12)
+DTSTART:20260422T201000Z
+SUMMARY:Athletics - Mariners 2026
+UID:fddd3c55-0d2b-452f-ac12-329a14ef3648@fddd.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: None\nType: B\, Attendees: Fritz Klein (3) Karen Boehmer (13)
+DURATION:PT3H
+LOCATION:Type: B\, Attendees: Fritz Klein (3) Karen Boehmer (13)
+DTSTART:20260506T201000Z
+SUMMARY:Braves - Mariners 2026
+UID:65f08470-7e0a-4681-b2dd-4ad883312bdc@65f0.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: Stars & Stripes Soccer Jersey Day (First 15\,000 Fans\, presented by Alaska Airlines)\nType: B\, Attendees: Karen Boehmer (16) Karen Boehmer (16)
+DURATION:PT3H
+LOCATION:Type: B\, Attendees: Karen Boehmer (16) Karen Boehmer (16)
+DTSTART:20260618T201000Z
+SUMMARY:Orioles - Mariners 2026
+UID:b5a97a5f-731d-4b92-bcfd-695d2a1c003f@b5a9.org
 END:VEVENT
 END:VCALENDAR

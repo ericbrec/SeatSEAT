@@ -7,25 +7,12 @@ ACTION:DISPLAY
 DESCRIPTION:Reminder
 TRIGGER:PT1H30M
 END:VALARM
-DESCRIPTION:Promotions: Fourth of July – Patriotic Bucket Hat Giveaway (First 10\,000 Fans\, presented by Coca-Cola)\nType: A\, Attendees: Jordan Bork (11) Michael Jones (3)
+DESCRIPTION:Promotions: Aloha Shirt Day (First 15\,000 Fans)\nType: A\, Attendees: Jordan Bork (1) Jordan Bork (1)
 DURATION:PT3H
-LOCATION:Type: A\, Attendees: Jordan Bork (11) Michael Jones (3)
-DTSTART:20260704T201000Z
-SUMMARY:Game vs Blue Jays 
-UID:754d247f-6b6a-4f5d-aed4-e00eafa3db6f@754d.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: Randy Johnson ’80s Jersey Night (First 20\,000 Fans\, presented by T-Mobile)\nType: D\, Attendees: Jordan Bork (4) Michael Erisman (8)
-DURATION:PT3H
-LOCATION:Type: D\, Attendees: Jordan Bork (4) Michael Erisman (8)
-DTSTART:20260502T014500Z
-SUMMARY:Game vs Royals 
-UID:2d723328-7112-4900-b123-0275118be4c1@2d72.org
+LOCATION:Type: A\, Attendees: Jordan Bork (1) Jordan Bork (1)
+DTSTART:20260801T201000Z
+SUMMARY:Twins - Mariners 2026
+UID:6036d6d5-c80e-4083-86af-cdf745c2fbaf@6036.org
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -37,60 +24,8 @@ DESCRIPTION:Promotions: None\nType: D\, Attendees: Eric Brechner (34) Jordan Bor
 DURATION:PT3H
 LOCATION:Type: D\, Attendees: Eric Brechner (34) Jordan Bork (21)
 DTSTART:20260412T201000Z
-SUMMARY:Game vs Astros 
-UID:d23d4cc1-7a76-4360-be15-2697a279df12@d23d.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: Aloha Shirt Day (First 15\,000 Fans)\nType: A\, Attendees: Jordan Bork (1) Jordan Bork (1)
-DURATION:PT3H
-LOCATION:Type: A\, Attendees: Jordan Bork (1) Jordan Bork (1)
-DTSTART:20260801T201000Z
-SUMMARY:Game vs Twins 
-UID:0fd0cd4d-925a-4dc3-a2f0-65e2d5afa236@0fd0.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: None\nType: B\, Attendees: Jordan Bork (31) Jordan Bork (31)
-DURATION:PT3H
-LOCATION:Type: B\, Attendees: Jordan Bork (31) Jordan Bork (31)
-DTSTART:20260329T232000Z
-SUMMARY:Game vs Guardians 
-UID:5697ff2f-7fa4-4e7b-a5e1-30215ecd27d3@5697.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: None\nType: C\, Attendees: Al Erisman (5) Jordan Bork (1)
-DURATION:PT3H
-LOCATION:Type: C\, Attendees: Al Erisman (5) Jordan Bork (1)
-DTSTART:20260621T201000Z
-SUMMARY:Game vs Red Sox 
-UID:8665ddde-5081-4b01-9053-1d906d005bd1@8665.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: Kids Appreciation Day (presented by BECU)\nType: C\, Attendees: Jordan Bork (21) Jordan Bork (21)
-DURATION:PT3H
-LOCATION:Type: C\, Attendees: Jordan Bork (21) Jordan Bork (21)
-DTSTART:20260906T201000Z
-SUMMARY:Game vs Athletics 
-UID:30634845-158f-44fb-991a-562cbb52f2dd@3063.org
+SUMMARY:Astros - Mariners 2026
+UID:3cbd712a-b5a9-4a7d-9a0e-3856859da573@3cbd.org
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -102,8 +37,8 @@ DESCRIPTION:Promotions: None\nType: B\, Attendees: Jordan Bork (35) Michael Eris
 DURATION:PT3H
 LOCATION:Type: B\, Attendees: Jordan Bork (35) Michael Erisman (6)
 DTSTART:20260421T014000Z
-SUMMARY:Game vs Athletics 
-UID:b8ddab74-babc-4e85-b8c0-5fc19080c78a@b8dd.org
+SUMMARY:Athletics - Mariners 2026
+UID:73864ad9-882d-46f2-a329-66364dbdf337@7386.org
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -115,7 +50,72 @@ DESCRIPTION:Promotions: Fireworks Night (presented by T-Mobile)\nType: B\, Atten
 DURATION:PT3H
 LOCATION:Type: B\, Attendees: Al Erisman (16) Jordan Bork (15)
 DTSTART:20260530T021000Z
-SUMMARY:Game vs D-backs 
-UID:c135d1aa-153b-4e39-8e9e-218c92766113@c135.org
+SUMMARY:D-backs - Mariners 2026
+UID:f1b11803-0715-4a80-8b6c-1eca5298e44e@f1b1.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: None\nType: B\, Attendees: Jordan Bork (31) Jordan Bork (31)
+DURATION:PT3H
+LOCATION:Type: B\, Attendees: Jordan Bork (31) Jordan Bork (31)
+DTSTART:20260329T232000Z
+SUMMARY:Guardians - Mariners 2026
+UID:948581ed-0140-4e64-afca-14850fa028d7@9485.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: Kids Appreciation Day (presented by BECU)\nType: C\, Attendees: Jordan Bork (21) Jordan Bork (21)
+DURATION:PT3H
+LOCATION:Type: C\, Attendees: Jordan Bork (21) Jordan Bork (21)
+DTSTART:20260906T201000Z
+SUMMARY:Athletics - Mariners 2026
+UID:b2aa4a0a-48cc-469c-bbbb-da35b1015c19@b2aa.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: None\nType: C\, Attendees: Al Erisman (5) Jordan Bork (1)
+DURATION:PT3H
+LOCATION:Type: C\, Attendees: Al Erisman (5) Jordan Bork (1)
+DTSTART:20260621T201000Z
+SUMMARY:Red Sox - Mariners 2026
+UID:e2e2582c-2549-424b-ae1e-9f6e9efd9e25@e2e2.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: Fourth of July – Patriotic Bucket Hat Giveaway (First 10\,000 Fans\, presented by Coca-Cola)\nType: A\, Attendees: Jordan Bork (11) Michael Jones (3)
+DURATION:PT3H
+LOCATION:Type: A\, Attendees: Jordan Bork (11) Michael Jones (3)
+DTSTART:20260704T201000Z
+SUMMARY:Blue Jays - Mariners 2026
+UID:118adce2-3988-4bfd-aa6b-bb5c3eebfcbe@118a.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: Randy Johnson ’80s Jersey Night (First 20\,000 Fans\, presented by T-Mobile)\nType: D\, Attendees: Jordan Bork (4) Michael Erisman (8)
+DURATION:PT3H
+LOCATION:Type: D\, Attendees: Jordan Bork (4) Michael Erisman (8)
+DTSTART:20260502T014500Z
+SUMMARY:Royals - Mariners 2026
+UID:7477ea81-6df2-43d8-a121-5841e680c6e5@7477.org
 END:VEVENT
 END:VCALENDAR

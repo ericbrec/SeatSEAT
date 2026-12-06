@@ -7,38 +7,12 @@ ACTION:DISPLAY
 DESCRIPTION:Reminder
 TRIGGER:PT1H30M
 END:VALARM
-DESCRIPTION:Promotions: Hello Kitty® Clear Crossbody Bag Night (First 20\,000 Fans\, presented by Starbucks)\nType: B\, Attendees: Eric Brechner (17) Michael Erisman (10)
+DESCRIPTION:Promotions: Cal Raleigh POP! Collectible 3-Day Giveaway (First 10\,000 Fans\, presented by Funko)\nType: A\, Attendees: Eric Brechner (27) Fritz Klein (27)
 DURATION:PT3H
-LOCATION:Type: B\, Attendees: Eric Brechner (17) Michael Erisman (10)
-DTSTART:20260516T014000Z
-SUMMARY:Game vs Padres 
-UID:2d69df8d-37a5-4a53-ae11-9539c916b2be@2d69.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: Opening Day – Magnetic Schedule Giveaway (First 35\,000 Fans\, presented by Starbucks)\nType: A\, Attendees: Eric Brechner (1) Tom Grandine (1)
-DURATION:PT3H
-LOCATION:Type: A\, Attendees: Eric Brechner (1) Tom Grandine (1)
-DTSTART:20260327T021000Z
-SUMMARY:Game vs Guardians 
-UID:6ce150f1-ea0c-44cb-a4ef-f229ad407b4c@6ce1.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: None\nType: A\, Attendees: Cole Graves (24) Eric Brechner (67)
-DURATION:PT3H
-LOCATION:Type: A\, Attendees: Cole Graves (24) Eric Brechner (67)
-DTSTART:20260802T201000Z
-SUMMARY:Game vs Twins 
-UID:8be0ef9a-d18f-4a8e-b765-e0cdb3934515@8be0.org
+LOCATION:Type: A\, Attendees: Eric Brechner (27) Fritz Klein (27)
+DTSTART:20260703T014000Z
+SUMMARY:Angels - Mariners 2026
+UID:d2ba9681-4e00-452c-b07e-3edb7448eb63@d2ba.org
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -50,164 +24,8 @@ DESCRIPTION:Promotions: ’90s Pin Day (First 10\,000 Fans\, presented by KeyBan
 DURATION:PT3H
 LOCATION:Type: C\, Attendees: Eric Brechner (7) Michael Rochester (11)
 DTSTART:20260531T201000Z
-SUMMARY:Game vs D-backs 
-UID:1d343bb6-356b-4972-abd2-ea16e26d127a@1d34.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: None\nType: B\, Attendees: Eric Brechner (37) Ryan Falls (5)
-DURATION:PT3H
-LOCATION:Type: B\, Attendees: Eric Brechner (37) Ryan Falls (5)
-DTSTART:20260826T014000Z
-SUMMARY:Game vs Phillies 
-UID:13bda9d6-bbbb-43d6-af8e-fcaa07820ab3@13bd.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: ’20s Pin Night (First 10\,000 Fans\, presented by KeyBank)\nType: A\, Attendees: Eric Brechner (4) Michael Rochester (2)
-DURATION:PT3H
-LOCATION:Type: A\, Attendees: Eric Brechner (4) Michael Rochester (2)
-DTSTART:20260927T014000Z
-SUMMARY:Game vs Angels 
-UID:06ea4834-cea6-4bcf-890d-ece3b9c31439@06ea.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: Andrés Muñoz POP! Collectible 3-Day Giveaway (First 10\,000 Fans\, presented by Funko)\nType: B\, Attendees: Eric Brechner (23) Tom Grandine (25)
-DURATION:PT3H
-LOCATION:Type: B\, Attendees: Eric Brechner (23) Tom Grandine (25)
-DTSTART:20260910T014000Z
-SUMMARY:Game vs Rangers 
-UID:04b88d89-dba9-46b8-982f-4cf5c7e07edf@04b8.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: Bryan Woo Bobblehead Night (First 20\,000 Fans\, presented by Lexus)\nType: C\, Attendees: Al Erisman (8) Eric Brechner (2)
-DURATION:PT3H
-LOCATION:Type: C\, Attendees: Al Erisman (8) Eric Brechner (2)
-DTSTART:20260906T014000Z
-SUMMARY:Game vs Athletics 
-UID:0e6471aa-3862-49d4-8e9c-13cdfada6fcf@0e64.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: None\nType: B\, Attendees: Eric Brechner (42) Fritz Klein (5)
-DURATION:PT3H
-LOCATION:Type: B\, Attendees: Eric Brechner (42) Fritz Klein (5)
-DTSTART:20260722T194000Z
-SUMMARY:Game vs Reds 
-UID:86d882f4-8649-4396-b7da-010de8898dc3@86d8.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: None\nType: D\, Attendees: Eric Brechner (34) Jordan Bork (21)
-DURATION:PT3H
-LOCATION:Type: D\, Attendees: Eric Brechner (34) Jordan Bork (21)
-DTSTART:20260412T201000Z
-SUMMARY:Game vs Astros 
-UID:708abdbe-a81b-48aa-a7c6-2e901b27157e@708a.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: Fireworks Night (presented by T-Mobile)\nType: A\, Attendees: Eric Brechner (55) Mike Neff (17)
-DURATION:PT3H
-LOCATION:Type: A\, Attendees: Eric Brechner (55) Mike Neff (17)
-DTSTART:20260704T021000Z
-SUMMARY:Game vs Blue Jays 
-UID:3c100a6b-8b01-49cd-9d5f-9fde04324d1a@3c10.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: ’80s Pin Day (First 10\,000 Fans\, presented by KeyBank)\nType: A\, Attendees: Eric Brechner (8) Michael Rochester (15)
-DURATION:PT3H
-LOCATION:Type: A\, Attendees: Eric Brechner (8) Michael Rochester (15)
-DTSTART:20260503T201000Z
-SUMMARY:Game vs Royals 
-UID:f2f37f29-54f2-4cb0-8e5d-be29b599b0e0@f2f3.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: Cal Raleigh POP! Collectible 3-Day Giveaway (First 10\,000 Fans\, presented by Funko)\nType: A\, Attendees: Eric Brechner (27) Fritz Klein (27)
-DURATION:PT3H
-LOCATION:Type: A\, Attendees: Eric Brechner (27) Fritz Klein (27)
-DTSTART:20260703T014000Z
-SUMMARY:Game vs Angels 
-UID:d083ac6a-6a73-4287-b4fc-cfeb74360535@d083.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: Fireworks Night (presented by T-Mobile)\nType: B\, Attendees: Al Erisman (1) Eric Brechner (12)
-DURATION:PT3H
-LOCATION:Type: B\, Attendees: Al Erisman (1) Eric Brechner (12)
-DTSTART:20260822T021000Z
-SUMMARY:Game vs Cubs 
-UID:e9861554-e800-4f8f-bb02-f9bc5549d424@e986.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: None\nType: C\, Attendees: Al Erisman (13) Eric Brechner (41)
-DURATION:PT3H
-LOCATION:Type: C\, Attendees: Al Erisman (13) Eric Brechner (41)
-DTSTART:20260805T014000Z
-SUMMARY:Game vs Tigers 
-UID:d221fcd5-b55e-410b-9ac5-4311730eb44b@d221.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: None\nType: B\, Attendees: Eric Brechner (31) Ryan Falls (52)
-DURATION:PT3H
-LOCATION:Type: B\, Attendees: Eric Brechner (31) Ryan Falls (52)
-DTSTART:20260422T014000Z
-SUMMARY:Game vs Athletics 
-UID:26a42403-40b3-40bc-8b6b-163c8258d42c@26a4.org
+SUMMARY:D-backs - Mariners 2026
+UID:a2f10120-625c-40b4-b309-3f3b2395a213@a2f1.org
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -219,21 +37,8 @@ DESCRIPTION:Promotions: None\nType: B\, Attendees: Al Erisman (18) Eric Brechner
 DURATION:PT3H
 LOCATION:Type: B\, Attendees: Al Erisman (18) Eric Brechner (19)
 DTSTART:20260506T014000Z
-SUMMARY:Game vs Braves 
-UID:dd557a0a-2fca-4c36-af94-a4b512168ad4@dd55.org
-END:VEVENT
-BEGIN:VEVENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:PT1H30M
-END:VALARM
-DESCRIPTION:Promotions: None\nType: C\, Attendees: Eric Brechner (21) Ryan Falls (20)
-DURATION:PT3H
-LOCATION:Type: C\, Attendees: Eric Brechner (21) Ryan Falls (20)
-DTSTART:20260924T021000Z
-SUMMARY:Game vs Astros 
-UID:2e98f45c-dfdd-41d7-95e8-9bb82a6101ec@2e98.org
+SUMMARY:Braves - Mariners 2026
+UID:d5b929b5-4aa9-4591-b0b2-bba5fdf907d3@d5b9.org
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -245,8 +50,8 @@ DESCRIPTION:Promotions: None\nType: A\, Attendees: Eric Brechner (47) Tom Grandi
 DURATION:PT3H
 LOCATION:Type: A\, Attendees: Eric Brechner (47) Tom Grandine (16)
 DTSTART:20260617T014000Z
-SUMMARY:Game vs Orioles 
-UID:bd2a38fb-0b02-4493-b4fc-6a7ba241af9d@bd2a.org
+SUMMARY:Orioles - Mariners 2026
+UID:46316287-3db6-4ce8-b0e4-635808016df3@4631.org
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -254,12 +59,12 @@ ACTION:DISPLAY
 DESCRIPTION:Reminder
 TRIGGER:PT1H30M
 END:VALARM
-DESCRIPTION:Promotions: ’00s Pin Day (First 10\,000 Fans\, presented by KeyBank)\nType: C\, Attendees: Eric Brechner (6) Michael Rochester (7)
+DESCRIPTION:Promotions: ’80s Pin Day (First 10\,000 Fans\, presented by KeyBank)\nType: A\, Attendees: Eric Brechner (8) Michael Rochester (15)
 DURATION:PT3H
-LOCATION:Type: C\, Attendees: Eric Brechner (6) Michael Rochester (7)
-DTSTART:20260719T201000Z
-SUMMARY:Game vs Giants 
-UID:a6630085-455a-4fd7-8b34-8fb48e18a39a@a663.org
+LOCATION:Type: A\, Attendees: Eric Brechner (8) Michael Rochester (15)
+DTSTART:20260503T201000Z
+SUMMARY:Royals - Mariners 2026
+UID:64fec7b7-7adb-4f89-9f4c-23f359f020c8@64fe.org
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -271,8 +76,86 @@ DESCRIPTION:Promotions: None\nType: D\, Attendees: Eric Brechner (50) Fritz Klei
 DURATION:PT3H
 LOCATION:Type: D\, Attendees: Eric Brechner (50) Fritz Klein (7)
 DTSTART:20260401T201000Z
-SUMMARY:Game vs Yankees 
-UID:067f1e6f-7457-4e99-8f8d-31aaa7a503f5@067f.org
+SUMMARY:Yankees - Mariners 2026
+UID:9095d638-e96b-4447-9337-21411e343207@9095.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: Bryan Woo Bobblehead Night (First 20\,000 Fans\, presented by Lexus)\nType: C\, Attendees: Al Erisman (8) Eric Brechner (2)
+DURATION:PT3H
+LOCATION:Type: C\, Attendees: Al Erisman (8) Eric Brechner (2)
+DTSTART:20260906T014000Z
+SUMMARY:Athletics - Mariners 2026
+UID:62810661-87a4-4a55-9f82-1c22d546519b@6281.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: Opening Day – Magnetic Schedule Giveaway (First 35\,000 Fans\, presented by Starbucks)\nType: A\, Attendees: Eric Brechner (1) Tom Grandine (1)
+DURATION:PT3H
+LOCATION:Type: A\, Attendees: Eric Brechner (1) Tom Grandine (1)
+DTSTART:20260327T021000Z
+SUMMARY:Guardians - Mariners 2026
+UID:adfcf74c-ee97-46a0-932b-a5d7c110dd16@adfc.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: Fireworks Night (presented by T-Mobile)\nType: A\, Attendees: Eric Brechner (55) Mike Neff (17)
+DURATION:PT3H
+LOCATION:Type: A\, Attendees: Eric Brechner (55) Mike Neff (17)
+DTSTART:20260704T021000Z
+SUMMARY:Blue Jays - Mariners 2026
+UID:aef9b1e5-3b97-4131-a609-4079120140c5@aef9.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: None\nType: B\, Attendees: Eric Brechner (31) Ryan Falls (52)
+DURATION:PT3H
+LOCATION:Type: B\, Attendees: Eric Brechner (31) Ryan Falls (52)
+DTSTART:20260422T014000Z
+SUMMARY:Athletics - Mariners 2026
+UID:b3aab5fd-ed72-44f5-a0c2-6e328dcb67a8@b3aa.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: None\nType: B\, Attendees: Eric Brechner (37) Ryan Falls (5)
+DURATION:PT3H
+LOCATION:Type: B\, Attendees: Eric Brechner (37) Ryan Falls (5)
+DTSTART:20260826T014000Z
+SUMMARY:Phillies - Mariners 2026
+UID:69079ca9-bb07-495d-9ed4-f881a1760ce8@6907.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: None\nType: C\, Attendees: Al Erisman (13) Eric Brechner (41)
+DURATION:PT3H
+LOCATION:Type: C\, Attendees: Al Erisman (13) Eric Brechner (41)
+DTSTART:20260805T014000Z
+SUMMARY:Tigers - Mariners 2026
+UID:6be3fe0e-34dd-480e-a268-aa69dd1be8d1@6be3.org
 END:VEVENT
 BEGIN:VEVENT
 BEGIN:VALARM
@@ -284,7 +167,124 @@ DESCRIPTION:Promotions: 50 Seasons Celebration Night\nType: A\, Attendees: Eric 
 DURATION:PT3H
 LOCATION:Type: A\, Attendees: Eric Brechner (9) Tom Grandine (12)
 DTSTART:20260809T015000Z
-SUMMARY:Game vs Rays 
-UID:489c88f9-e1ad-4c69-a7a9-4db81475babf@489c.org
+SUMMARY:Rays - Mariners 2026
+UID:c9b710a6-4142-461a-82d9-a4086f03009f@c9b7.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: None\nType: C\, Attendees: Eric Brechner (21) Ryan Falls (20)
+DURATION:PT3H
+LOCATION:Type: C\, Attendees: Eric Brechner (21) Ryan Falls (20)
+DTSTART:20260924T021000Z
+SUMMARY:Astros - Mariners 2026
+UID:21ced6cb-27e0-4586-a213-58bd28cfd317@21ce.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: None\nType: D\, Attendees: Eric Brechner (34) Jordan Bork (21)
+DURATION:PT3H
+LOCATION:Type: D\, Attendees: Eric Brechner (34) Jordan Bork (21)
+DTSTART:20260412T201000Z
+SUMMARY:Astros - Mariners 2026
+UID:3163e4da-7ac4-4b31-9e58-988afa62da08@3163.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: ’20s Pin Night (First 10\,000 Fans\, presented by KeyBank)\nType: A\, Attendees: Eric Brechner (4) Michael Rochester (2)
+DURATION:PT3H
+LOCATION:Type: A\, Attendees: Eric Brechner (4) Michael Rochester (2)
+DTSTART:20260927T014000Z
+SUMMARY:Angels - Mariners 2026
+UID:9836e7c4-6c28-407c-90f2-ee434aa6ee0c@9836.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: ’00s Pin Day (First 10\,000 Fans\, presented by KeyBank)\nType: C\, Attendees: Eric Brechner (6) Michael Rochester (7)
+DURATION:PT3H
+LOCATION:Type: C\, Attendees: Eric Brechner (6) Michael Rochester (7)
+DTSTART:20260719T201000Z
+SUMMARY:Giants - Mariners 2026
+UID:724bd1e1-dc3d-43a1-bb22-968daeeb471e@724b.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: Hello Kitty® Clear Crossbody Bag Night (First 20\,000 Fans\, presented by Starbucks)\nType: B\, Attendees: Eric Brechner (17) Michael Erisman (10)
+DURATION:PT3H
+LOCATION:Type: B\, Attendees: Eric Brechner (17) Michael Erisman (10)
+DTSTART:20260516T014000Z
+SUMMARY:Padres - Mariners 2026
+UID:62f70f49-2403-4002-abc0-a5222ad0868c@62f7.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: Andrés Muñoz POP! Collectible 3-Day Giveaway (First 10\,000 Fans\, presented by Funko)\nType: B\, Attendees: Eric Brechner (23) Tom Grandine (25)
+DURATION:PT3H
+LOCATION:Type: B\, Attendees: Eric Brechner (23) Tom Grandine (25)
+DTSTART:20260910T014000Z
+SUMMARY:Rangers - Mariners 2026
+UID:82a8b474-d84e-4db0-abcd-fe3e41699777@82a8.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: Fireworks Night (presented by T-Mobile)\nType: B\, Attendees: Al Erisman (1) Eric Brechner (12)
+DURATION:PT3H
+LOCATION:Type: B\, Attendees: Al Erisman (1) Eric Brechner (12)
+DTSTART:20260822T021000Z
+SUMMARY:Cubs - Mariners 2026
+UID:7317678b-37f6-44fb-9fbc-743ac6c975f3@7317.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: None\nType: A\, Attendees: Cole Graves (24) Eric Brechner (67)
+DURATION:PT3H
+LOCATION:Type: A\, Attendees: Cole Graves (24) Eric Brechner (67)
+DTSTART:20260802T201000Z
+SUMMARY:Twins - Mariners 2026
+UID:fc12ee1f-22e5-4ac9-8419-9112a8a3965e@fc12.org
+END:VEVENT
+BEGIN:VEVENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:PT1H30M
+END:VALARM
+DESCRIPTION:Promotions: None\nType: B\, Attendees: Eric Brechner (42) Fritz Klein (5)
+DURATION:PT3H
+LOCATION:Type: B\, Attendees: Eric Brechner (42) Fritz Klein (5)
+DTSTART:20260722T194000Z
+SUMMARY:Reds - Mariners 2026
+UID:db77dfaa-8f20-4e32-b23c-4ae6a8c622c4@db77.org
 END:VEVENT
 END:VCALENDAR
