@@ -8,7 +8,7 @@
 
 Organizer Instructions
 ======================
-1. Download a copy of "Full Name - [Team] [Season].xlsx" to your target directory and rename it to reflect the desired team and season.
+1. Download a copy of "Full Name - [Team] [Season].xlsx" to your target directory and rename it to reflect the desired team and season. Note that "Full Name" will be replaced by the opponent name when creating calendar appointments. For example, if a game opponent is "Red Sox" and the template file name is "Full Name - Mariners 2026.xlsx" then the appointment title for that game will be "Red Sox - Mariners 2026".
 2. Fill out the Date, Time, Opponent, and Type columns in the template with your home game schedule (teams often have a sortable schedule page or offer a downloadable schedule). The Day column is calculated automatically. The Type column indicates the type of ticket which maps to a ticket price and number of pairs (see step 8). If all your games have the same price and number of pairs, just put "A" in the Type column for every game.
 3. Fill out the Promotions column in the template with whatever promotions have been announced, if any.
 4. The other game columns are calculated automatically--please don't change them. If you accidentally change them, you may need to start over.
